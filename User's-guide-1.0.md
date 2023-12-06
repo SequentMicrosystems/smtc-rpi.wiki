@@ -1,4 +1,4 @@
-### GENERAL DESCRIPTION
+## General Description
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/881fe881-d9d8-4f98-8b32-17d24ae3ebd4)
 
@@ -22,7 +22,7 @@ A tactile push button can be programmed to shut down the Raspberry Pi without us
 monitor.
 
 
-### FEATURES
+## Features
 
 - Eight Thermocouples DAQ 8-Layer Stackable HAT for Raspberry Pi
 - Supports Thermocouples type J, K, T, N, E, B, R and S
@@ -45,7 +45,7 @@ monitor.
 - OpenPLC module
 
 
-### WHAT’S IN YOUR KIT
+## What's in your kit
 
 1. Eight Thermocouples DAQ 8-Layer Stackable HAT for Raspberry Pi
 
@@ -71,7 +71,7 @@ plan to use multiple cards.
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/9dea27b6-38c2-42c3-a235-b85c1a7264d7)
 
 
-### QUICK START-UP GUIDE
+## Quick start-up quide
 
 1. Plug your card on top of your Raspberry Pi and power up the system
 
@@ -93,7 +93,7 @@ smtc
 The program will respond with a list of available commands.
 
 
-### BOARD LAYOUT
+## Board layout
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/f0578ba4-64a9-4e45-8e4c-7eed90cf42fa)
 
@@ -108,7 +108,7 @@ The program will respond with a list of available commands.
 9. RS485 terminator and selector
 
 
-### CONFIGURATION DIP SWITCH
+## Configuration dip switch
 
 The right three position of the connector J11 are used to select the stack level of the card:
 
@@ -118,7 +118,7 @@ The three rightmost switches select the stack level. The next two switches 485-R
 to connect the RS485 transceiver directly to the Raspberry Pi. The leftmost switch enables the
 terminator resistor of the RS485 port. Set this on if the card is the last one in the RS485 chain.
 
-### RS-485/MODBUS COMMUNICATION
+## RS-485/modbus Communication
 
 The Eight Thermocouples Card contains a standard RS485 transceiver which can be accessed both by the
 local processor and by Raspberry Pi. The desired configuration is set from three bypass switches on the
@@ -143,12 +143,12 @@ In both configurations the local processor needs to be programmed to release (ju
 control (jumpers removed) the RS485 signals. See the command line online help for further information.
 
 
-### RASPBERRY PI HEADER
+## Raspberry Pi Header
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/67e014ff-7628-4842-ad65-e95ade0d8f70)
 
 
-### POWER REQUIREMENTS
+## Power Requirements
 
 The Eight Universal Inputs Card requires an external 5VDC/3A regulated power supply. Power is supplied
 to the board through the dedicated connector in the upper right corner (see BOARD LAYOUT). Reverse
@@ -163,7 +163,7 @@ A local 3.3V regulator powers the digital circuits.
 **ON BOARD RESETTABLE FUSE:** 3A/8V
 
 
-### THERMOCOUPLE INPUTS
+## Thermocouple Inputs
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/9f462036-844f-4979-91e5-5945b1f33452)
 
@@ -175,7 +175,7 @@ range. The compensation for the thermocouple type is done in software. Thermocou
 types can be mixed and matched on the same board, providing complete flexibility for the user.
 
 
-### HARDWARE WATCHDOG
+## Hardware Watchdog
 
 The Eight Thermocouples Card contains a built-in hardware watchdog which will guarantee that your
 mission-critical project will continue running even if Raspberry Pi software hangs up. After power up the
@@ -190,7 +190,7 @@ number of resets is stored in flash and can be accessed or cleared from the comm
 watchdog commands are described by the online help function.
 
 
-### MECHANICAL SPECIFICATIONS
+### Mechanical Specifications
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/6111be72-8d9b-42d0-a116-d02129e17573)
 
@@ -200,7 +200,7 @@ pushbutton located in the same position. A 3D model for a modular, stackable enc
 download from our website.
 
 
-### SOFTWARE SETUP
+### Software Setup
 
 1. Have your Raspberry Pi ready with the latest OS.
 
