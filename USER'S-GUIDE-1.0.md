@@ -153,9 +153,9 @@ reset the Raspberry Pi in case of software lockup.
 
 A local 3.3V regulator powers the digital circuits.
 
-** POWER CONSUMPTION: ** 50 mA @ +5V
+**POWER CONSUMPTION:** 50 mA @ +5V
 
-** ON BOARD RESETTABLE FUSE: ** 3A/8V
+**ON BOARD RESETTABLE FUSE:** 3A/8V
 
 
 ### THERMOCOUPLE INPUTS
