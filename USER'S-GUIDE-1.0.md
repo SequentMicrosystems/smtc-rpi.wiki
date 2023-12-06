@@ -2,7 +2,7 @@
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/881fe881-d9d8-4f98-8b32-17d24ae3ebd4)
 
-Compatible with all Raspberry Pi versions from Zero to 4, this card offers a compact and inexpensive
+Compatible with all Raspberry Pi versions from Zero to 5, this card offers a compact and inexpensive
 solution for reading and storing data from up to 64 thermocouple temperature sensors. Using 24 bit
 delta-sigma A/D converters with four channels each, the card achieves better than 0.1% accuracy. Field
 calibration with a precision 100Ω resistor can lead to 0.01% precision.
