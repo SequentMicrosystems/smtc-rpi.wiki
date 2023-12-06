@@ -44,6 +44,7 @@ monitor.
 - Modbus RTU
 - OpenPLC module
 
+
 ### WHAT’S IN YOUR KIT
 
 1. Eight Thermocouples DAQ 8-Layer Stackable HAT for Raspberry Pi
@@ -73,7 +74,9 @@ plan to use multiple cards.
 ### QUICK START-UP GUIDE
 
 1. Plug your card on top of your Raspberry Pi and power up the system
+
 2. Enable I2C communication on Raspberry Pi using raspi-config.
+
 3. Install the software from github.com:
 ```bash
 cd
@@ -81,10 +84,12 @@ git clone https://github.com/SequentMicrosystems/smtc-rpi.git
 cd smtc-rpi
 sudo make install
 ```
+
 4. Run the software
 ```bash
 smtc
 ```
+
 The program will respond with a list of available commands.
 
 
@@ -198,6 +203,7 @@ download from our website.
 ### SOFTWARE SETUP
 
 1. Have your Raspberry Pi ready with the latest OS.
+
 2. Enable I2C communication:
 ```bash
 sudo raspi-config
@@ -216,10 +222,12 @@ git clone https://github.com/SequentMicrosystems/smtc-rpi.git
 cd smtc-rpi
 sudo make install
 ```
+
 4. Run the software:
 ```bash
 smtc
 ```
+
 The program will respond with a list of available commands.
 
 Run "smtc -h" for online help.
