@@ -45,7 +45,7 @@ monitor.
 - OpenPLC module
 
 
-## What's in your kit
+## What's in Your Kit
 
 1. Eight Thermocouples DAQ 8-Layer Stackable HAT for Raspberry Pi
 
@@ -71,7 +71,7 @@ plan to use multiple cards.
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/9dea27b6-38c2-42c3-a235-b85c1a7264d7)
 
 
-## Quick start-up quide
+## Quick Start-up Guide
 
 1. Plug your card on top of your Raspberry Pi and power up the system
 
@@ -93,7 +93,7 @@ smtc
 The program will respond with a list of available commands.
 
 
-## Board layout
+## Board Layout
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/f0578ba4-64a9-4e45-8e4c-7eed90cf42fa)
 
@@ -108,7 +108,7 @@ The program will respond with a list of available commands.
 9. RS485 terminator and selector
 
 
-## Configuration dip switch
+## Configuration Dip Switch
 
 The right three position of the connector J11 are used to select the stack level of the card:
 
@@ -190,7 +190,7 @@ number of resets is stored in flash and can be accessed or cleared from the comm
 watchdog commands are described by the online help function.
 
 
-### Mechanical Specifications
+## Mechanical Specifications
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/6111be72-8d9b-42d0-a116-d02129e17573)
 
@@ -200,7 +200,7 @@ pushbutton located in the same position. A 3D model for a modular, stackable enc
 download from our website.
 
 
-### Software Setup
+## Software Setup
 
 1. Have your Raspberry Pi ready with the latest OS.
 
