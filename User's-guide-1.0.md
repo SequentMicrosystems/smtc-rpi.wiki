@@ -52,12 +52,11 @@ monitor.
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/e09acc0e-23a2-4d49-bece-6e46eb293257)
 
 2. Mounting hardware
+    - Four M2.5x18mm male-female brass standoffs
+    - Four M2.5x5mm brass screws
+    - Four M2.5 brass nuts
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/55ef06f2-bdac-43e0-9282-a80c2dbd56a4)
-
-a. Four M2.5x18mm male-female brass standoffs
-b. Four M2.5x5mm brass screws
-c. Four M2.5 brass nuts
 
 3. Two jumpers.
 
@@ -85,7 +84,7 @@ cd smtc-rpi
 sudo make install
 ```
 
-4. Run the software
+4. Run the software:
 ```bash
 smtc
 ```
