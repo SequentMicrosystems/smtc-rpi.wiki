@@ -214,7 +214,7 @@ sudo raspi-config
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/c2e346ce-149a-47ec-a041-e42ab92114cf)
 
-3. Install the smtc software from github.com:
+3. Install the `smtc` software from github.com:
 ```bash
 cd
 git clone https://github.com/SequentMicrosystems/smtc-rpi.git
@@ -226,11 +226,11 @@ sudo make install
 ```bash
 smtc
 ```
+> The program will respond with a list of available commands.
 
-The program will respond with a list of available commands.
+- Run `smtc -h` for online help.
 
-Run "smtc -h" for online help.
-After installing the software, you can update it to the latest version with the commands:
+- After installing the software, you can update it to the latest version with the commands:
 ```bash
 cd ~/smtc-rpi
 git pull
