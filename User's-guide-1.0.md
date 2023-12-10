@@ -164,10 +164,10 @@ A local 3.3V regulator powers the digital circuits.
 
 ## Thermocouple Inputs
 
-![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/9f462036-844f-4979-91e5-5945b1f33452)
-
 Thermocouples can measure a wide range of temperatures, based on the metals used. The following
 table is a brief summary of thermocouple types and temperatures:
+
+![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/9f462036-844f-4979-91e5-5945b1f33452)
 
 The board can read thermocouple type J, K, T, N, E, B, R and S, thus covering a very large temperature
 range. The compensation for the thermocouple type is done in software. Thermocouples of multiple
