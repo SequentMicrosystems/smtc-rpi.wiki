@@ -58,14 +58,14 @@ monitor.
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/55ef06f2-bdac-43e0-9282-a80c2dbd56a4)
 
-3. Two jumpers.
+3. Two jumpers
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/55de5b06-fc53-42f4-bbed-a461df9dfdc8)
 
-You do not need the jumpers when using only one Card. See STACK LEVEL JUMPERS section if you
+> You do not need the jumpers when using only one Card. See Stack Level Jumpers section if you
 plan to use multiple cards.
 
-4. All the required female mating connectors.
+4. All the required female mating connectors
 
 ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/9dea27b6-38c2-42c3-a235-b85c1a7264d7)
 
