@@ -123,7 +123,6 @@ The left right positions of the switch SW1 are used to select the stack level of
 | | ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/523edc8e-65d5-4e7b-b118-8e09578d6656) | ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/78d7205a-18d2-4986-8cdf-8da7c89381ff) | ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/4893662c-c9af-4465-8559-5bddf567ac53) | ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/709cc56c-20d9-4025-82fa-2295a6439dd2) | ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/ce9c18c2-8997-44ea-8195-63262b59a0fd) | ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/b1bdb24a-4282-44df-b55f-ec74da415875) | ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/e31d8a24-1d58-4068-8674-4b151459e111) | ![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/66016761-8af1-4816-85ef-368648ca86de) |
 |:---------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | **Stack Level** | 0  | 1  | 2  | 3  | 4  | 5  | 6  | 7  |
-| **I2C Address** |0x50|0x51|0x52|0x53|0x54|0x55|0x56|0x57|
 
 ## RS-485/modbus Communication
 
