@@ -109,7 +109,7 @@ The program will respond with a list of available commands.
 
 ## Configuration Dip Switch
 
-![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/11e92166-a414-4fb4-b695-fbef37cc6b8e)
+![image](https://github.com/SequentMicrosystems/smtc-rpi/assets/63238534/91c1d6d2-ca8f-44e0-ad17-14e6807df554)
 
 The three rightmost switches select the stack level. The next two switches 485-RX and 485-TX are used
 to connect the RS485 transceiver directly to the Raspberry Pi. The leftmost switch enables the
