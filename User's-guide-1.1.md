@@ -5,7 +5,7 @@
 Compatible with all Raspberry Pi versions from Zero to 5, this card offers a compact and inexpensive
 solution for reading and storing data from up to 64 thermocouple temperature sensors. Using 24 bit
 delta-sigma A/D converters with four channels each, the card achieves better than 0.1% accuracy. Field
-calibration with a precision 100Ω resistor can lead to 0.01% precision.
+calibration with a precision voltage can lead to 0.01% precision.
 
 The card is compatible with all Raspberry Pi versions from Zero to 4. It shares the I2C bus using only two
 of the Raspberry Pi’s GPIO pins to manage all eight cards. This feature leaves the remaining 24 GPIOs
@@ -33,7 +33,7 @@ monitor.
 - Maximum acquisition speed 40 cps
 - RS485/MODBUS transceiver with in and out ports
 - Programmable threshold LEDs on all inputs
-- Pluggable Connectors 26-16 AWG wires for power and RS
+- Pluggable Connectors 26-16 AWG wires for power and RS485
 - On-board hardware watchdog
 - Reverse polarity power supply protection
 - General Purpose Pushbutton
